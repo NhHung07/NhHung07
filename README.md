@@ -2,9 +2,9 @@
 
 # Hi, I'm Trần Nhật Hưng 👋
 
-### Backend · AI/ML · Automation
+### Computer Science Student | AI Engineer
 
-I build reliable backend systems, practical machine-learning projects, and tools that turn ideas into useful products.
+I build AI systems that answer questions about Vietnamese documents and cite their sources.
 
 <p>
   <a href="https://github.com/NhHung07?tab=followers">
@@ -17,10 +17,10 @@ I build reliable backend systems, practical machine-learning projects, and tools
 
 ## About me
 
-- 🐍 I use **Python** across backend engineering, optimization, machine learning, and automation.
-- 🧠 I enjoy turning algorithms and models into complete, testable applications—not just notebooks.
-- 🧩 I care about clean architecture, reproducible experiments, privacy, and clear documentation.
-- 🛠️ I also build with **Java, C++, TypeScript, and JavaScript**.
+- 🐍 I'm a third-year **Computer Science** student looking for an **AI Engineer internship**.
+- 🧠 I work on **NLP** and **retrieval-augmented generation (RAG)**, especially how search results shape LLM answers.
+- 🧩 I compare models against simple baselines and track accuracy, latency, and the mistakes each model makes.
+- 🛠️ I train models with **Python** and **PyTorch** and deploy applications with **FastAPI**, **Docker**, and **AWS**.
 
 ## Tech stack
 
@@ -32,19 +32,14 @@ I build reliable backend systems, practical machine-learning projects, and tools
 
 | Project | Highlights | Stack |
 |---|---|---|
-| 🎟️ **[Cinema Booking System](https://github.com/NhHung07/cinema-booking-system)** | Full-stack booking platform with JWT authentication, transaction-safe seat reservations, migrations, tests, Docker, and load-testing scenarios. | FastAPI · React · TypeScript · PostgreSQL |
-| ♛ **[N-Queen Solver](https://github.com/NhHung07/N-Queen-Solver)** | Reproducible comparison of SAT encodings, CP-SAT, and optional MIP/CP solvers with validation, benchmarks, and plots. | Python · PySAT · OR-Tools · pytest |
-| 🔔 **[Codex Alerts](https://github.com/NhHung07/codex-alerts)** | Privacy-first Windows utility that turns Codex completion events into Google Calendar reminders, with installer, GUI, diagnostics, and tests. | Python · Google Calendar API · PyInstaller |
-| 📱 **[Human Activity Recognition](https://github.com/NhHung07/Human-Activity-States-from-Smartphone-Sensor)** | End-to-end sensor-classification pipeline with feature selection, model comparison, a **93.8%** test result, and a Streamlit demo. | scikit-learn · Pandas · Streamlit · Jupyter |
-| 👻 **[Multi-Agent Search](https://github.com/NhHung07/Multi-Agent-Search)** | Pacman agents powered by Reflex, Minimax, Alpha-Beta, Expectimax, and risk-aware evaluation functions. | Python · Search · Game AI |
-| 🙂 **[Emotion Detection](https://github.com/NhHung07/Emotion-Detection)** | Real-time webcam emotion classifier with a CNN model, training utilities, saved weights, and an interactive demo. | PyTorch · Computer Vision · Python |
+| 🔍 **[TriRAG — RAG Retrieval & Evaluation System](https://github.com/NhHung07/TriRAG)** | Designed a shared framework to compare **11 retrieval configurations** on HotpotQA. | Python · BGE-M3 · LLM API · Streamlit |
+| 📱 **[Human Activity Recognition from Smartphone Sensors](https://github.com/NhHung07/Human-Activity-States-from-Smartphone-Sensor)** | Classified six activities with **93.8% test accuracy** using 121 sensor features. | Python · scikit-learn · Streamlit |
+| 🎟️ **[Cinema Booking System — Full-stack Web](https://github.com/NhHung07/cinema-booking-system)** | Prevented double bookings with seat holds and PostgreSQL constraints. | FastAPI · PostgreSQL · React · TypeScript · Docker |
+| ☁️ **[Dynamic PDF Watermarking Pipeline on AWS](https://github.com/NhHung07/Dynamic-PDF-Watermarking-Pipeline)** | Scaled to four EC2 instances with **99.61% success** across 1,551 test requests. | AWS EC2/ALB/ASG · S3 · EFS · RDS · FastAPI |
+| 📐 **[Bandwidth Minimization Problem — Exact Solvers & SAT](https://github.com/NhHung07/Bandwidth-Minimization-Problem)** | Incremental SAT found a smaller bandwidth than repeated SAT on **77 of 113 graphs**. | Python · PySAT · OR-Tools · Gurobi · CPLEX |
+| 👻 **[Multi-Agent Pacman AI](https://github.com/NhHung07/Multi-Agent-Search)** | Designed risk-aware evaluation functions to guide Pacman’s moves. | Python · Adversarial Search |
 
 ## GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NhHung07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="NhHung07's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NhHung07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=NhHung07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
